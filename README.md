@@ -1,4 +1,4 @@
-# NyayaBill
+# Smart Bill Checker
 
 AI-based bill verification and overcharge detection system. Groq AI reads the bill photo; fixed JavaScript rules check the maths.
 

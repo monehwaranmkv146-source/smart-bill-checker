@@ -49,7 +49,7 @@ export default function App() {
       <Complaint bill={bill} res={res} lang={lang} />
       <History list={history} onOpen={h => { open(h.bill, h.ignored); go('result'); }} onDelete={id => keep(history.filter(h => h.id !== id))} />
       <HowItWorks />
-      <footer><div className="in">NyayaBill: AI-based bill verification and overcharge detection system. College project. Not legal advice.</div></footer>
+      <footer><div className="in">Smart Bill Checker: AI-based bill verification and overcharge detection system. College project. Not legal advice.</div></footer>
     </>
   );
 }
