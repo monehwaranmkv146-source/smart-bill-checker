@@ -9,7 +9,7 @@ button,.btn{font:600 17px/1.2 "Anek Tamil",system-ui,sans-serif;min-height:46px;
 input,textarea{font:16px/1.4 "Anek Tamil",system-ui,sans-serif;width:100%;min-height:46px;padding:9px 11px;border:1.5px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink)}
 :focus-visible,.file:focus-within{outline:3px solid var(--red);outline-offset:2px}.small{font-size:15px}[hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:28px}nav b{font-size:24px;font-weight:800}nav div{display:flex;gap:16px;flex-wrap:wrap}nav a{color:inherit;min-height:44px;display:flex;align-items:center}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:28px}nav b{font-size:24px;font-weight:800}.brand{display:inline-flex;align-items:center;gap:10px}.brand img{display:block;border-radius:7px}nav div{display:flex;gap:16px;flex-wrap:wrap}nav a{color:inherit;min-height:44px;display:flex;align-items:center}
 .hero{display:grid;grid-template-columns:1fr minmax(0,440px);gap:clamp(28px,5vw,72px);align-items:center}.hero>div:first-child{display:grid;gap:18px}
 .file{position:relative;overflow:hidden}.file input{position:absolute;inset:0;opacity:0;cursor:pointer;height:100%}
 .samples button{border-width:1.5px;font-size:15px;padding:8px 13px}

@@ -4,7 +4,7 @@ export default function Upload({ bill, res, busy, message, onPhoto, onBlank, onS
   const pick = e => { const f = e.target.files[0]; e.target.value = ''; if (f) onPhoto(f); };
   return (
     <header className="band sun" id="top"><div className="in">
-      <nav><b>NyayaBill</b><div><a href="#review">Bill</a><a href="#result">Result</a><a href="#history">History</a></div></nav>
+      <nav><b className="brand"><img src="/logo.svg" alt="" width="32" height="32" />NyayaBill</b><div><a href="#review">Bill</a><a href="#result">Result</a><a href="#history">History</a></div></nav>
       <div className="hero">
         <div>
           <h1>Is your restaurant bill right?</h1>
